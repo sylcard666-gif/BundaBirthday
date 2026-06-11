@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ========== AUDIO ========== -->
+    <!-- 🎵 GANTI SRC dengan path music kamu, misal: "music/happy.mp3" -->
+    <audio id="bgMusic" loop>
+      <source src="music/nadin.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- ========== PAGE 1: ENVELOPE ========== -->
+    <section class="page active" id="page1">
+      <div class="page1-content">
+        <h1 class="title-script">Press the Envelope</h1>
+        <div class="envelope-wrapper" id="envelopeBtn">
+          <div class="envelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-body"></div>
+            <div class="wax-seal">
+              <span class="seal-icon">❦</span>
+            </div>
+          </div>
+        </div>
+        <p class="tap-hint">tap to lanjut</p>
+      </div>
+      <div class="petals-container" id="petals1"></div>
+    </section>
+
+    <!-- ========== PAGE 2: CARD + PHOTOS ========== -->
+    <section class="page" id="page2">
+      <div class="page2-layout">
+        <!-- Left photos -->
+        <div class="side-photos left-photos">
+          <!-- 🖼️ GANTI src foto sesuai keinginan kamu -->
+          <div class="polaroid tilt-left">
+            <img src="foto/foto1.jpeg" alt="Photo 1" />
+          </div>
+          <div class="polaroid tilt-right">
+            <img src="foto/foto2.jpeg" alt="Photo 2" />
+          </div>
+        </div>
+
+        <!-- Center card -->
+        <div class="center-card">
+          <div class="open-envelope">
+            <div class="letter-card">
+              <h2 class="script-title">Happy<br />Birthday</h2>
+              <!-- 📅 GANTI tanggal di bawah ini -->
+              <p class="bday-date">11 - 06 - 1987</p>
+            </div>
+          </div>
+          <div class="deco-butterfly">🦋</div>
+          <div class="deco-rose-pink">🌸</div>
+        </div>
+
+        <!-- Right photos -->
+        <div class="side-photos right-photos">
+          <div class="polaroid tilt-right">
+            <img src="foto/foto3.jpeg" alt="Photo 3" />
+          </div>
+          <div class="polaroid tilt-left">
+            <img src="foto/foto4.jpeg" alt="Photo 4" />
+          </div>
+        </div>
+      </div>
+
+      <button class="tap-surprise-btn" id="toPage3Btn">TAP FOR SURPRISE</button>
+      <button class="back-btn" id="backTo1Btn">◀ BACK</button>
+      <div class="petals-container" id="petals2"></div>
+    </section>
+
+    <!-- ========== PAGE 3: PHOTO COLLAGE ========== -->
+    <section class="page" id="page3">
+      <div class="collage-grid">
+        <!-- 🖼️ Ganti src dengan 3 foto kamu -->
+        <div class="collage-strip">
+          <img src="foto/foto5.jpeg" alt="Photo 1" />
+        </div>
+        <div class="collage-strip">
+          <img src="foto/foto6.jpeg" alt="Photo 2" />
+        </div>
+        <div class="collage-strip">
+          <img src="foto/foto7.jpeg" alt="Photo 3" />
+        </div>
+      </div>
+      <div class="collage-decos">
+        <span class="deco d-heart1">🩷</span>
+        <span class="deco d-heart2">🩷</span>
+        <span class="deco d-saturn">🪐</span>
+        <span class="deco d-planet">💜</span>
+        <span class="deco d-whale">🐳</span>
+      </div>
+      <button class="back-btn" id="backTo2Btn">◀ BACK</button>
+      <button class="next-btn" id="toPage4Btn">Baca Surat ▶</button>
+    </section>
+
+    <!-- ========== PAGE 4: LOVE LETTER ========== -->
+    <section class="page" id="page4">
+      <div class="letter-page">
+        <!-- Letter card -->
+        <div class="letter-paper">
+          <h3 class="letter-to">Happy Birthday Bundaa</h3>
+          <!-- 💌 UBAH isi pesan di bawah ini -->
+          <p class="letter-body">
+            "Untuk bunda, terimakasih sudah lahir di dunia ini, terimakasih
+            sudah mengizinkan aku menjadi anakmu, terimakasih sudah bekerja
+            keras selama ini, As long as you're smiling, I'm happy. Stay happy."
+          </p>
+          <div class="rose-left">🌹🌹🌹</div>
+        </div>
+
+        <!-- Photo frame -->
+        <div class="photo-frame-wrap">
+          <div class="gold-frame">
+            <!-- 🖼️ GANTI dengan foto utama kamu -->
+            <img src="foto/foto8.jpeg" alt="Main Photo" />
+          </div>
+          <div class="camera-deco">📷</div>
+          <div class="rose-right">🌹🌹</div>
+        </div>
+      </div>
+
+      <button class="back-btn" id="backTo3Btn">◀ BACK</button>
+      <div class="sparkles-container" id="sparkles4"></div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
